@@ -1,0 +1,147 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: inter;
+}
+
+.alinhartitle{
+     display: flex; 
+     flex-direction: row;
+    align-items: center;
+     justify-content: space-evenly;
+    background-color: #7a3611;
+    height: 80px;
+    width: 2500px; 
+    
+}
+
+.logocafe{
+  width: 50px;
+  height: 50px;  
+}
+
+.titlelogo{
+    font-size: 30px;
+    color: white;
+}
+
+.pp{
+color: white;
+font-size: 20px;
+}
+
+.categorias{
+display: flex ;
+flex-direction: row;
+gap: 50px;
+}
+
+ul{
+    display: flex;
+    align-items: center;
+}
+
+
+a{
+    text-decoration: none;
+    list-style: none; 
+}
+
+.banner{
+    background-image: url("assetes/banner.png.jpg");
+    background-position: center;
+    background-size: cover;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.btn-menu{
+    background-color: #f37021;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.productos{
+    padding: 50px;
+    text-align: center;
+    background-color: white;
+}
+
+.botao{
+    display: flex;
+    justify-content: center;
+    
+}
+
+.btn-cafe{
+    border-radius: 10px;
+    width: 90px;
+    height: 35px;
+    font-size: 15px;
+    margin: 10px;
+    background-color: #e07600;
+    color: #ffff;
+    border: none;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center ;
+}
+
+.btnormal{
+ border-radius: 10px;
+    width: 90px;
+    height: 35px;
+    font-size: 15px;
+    margin: 10px;
+    background-color: #ffffff;
+    color: #000000;
+    border: none;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center ;
+    border: 1px solid #a5a1a1;   
+}
+
+.card01{
+    background-color: #dfdede;
+    width: 350px;
+    border-radius: 10px;
+}
+#xicarai{
+    width: 350px;
+    height: 250px;
+    border-radius: 10px;
+
+}
+
+.coresdolar{
+    color: #6e3c03;
+}
+
+.maiorcard{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 40px;
+}
+
+.btncard01{
+    border-radius: 10px;
+    width: 90px;
+    height: 35px;
+    font-size: 15px;
+    margin: 10px;
+    background-color: #e07600;
+    color: #ffffff;
+    border: none
+}
